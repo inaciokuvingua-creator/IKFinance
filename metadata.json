@@ -1,0 +1,8 @@
+{
+  "name": "Copy of IK",
+  "description": "Imported from GitHub: inaciokuvingua-creator/IK",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
